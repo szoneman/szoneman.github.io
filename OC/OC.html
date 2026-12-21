@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="utf-8">
+        <title>Portfolio</title>
+        <style>
+            @font-face {
+                font-family: myFont;
+                src: url(Anta-Regular.ttf);
+            }
+
+            * {
+                margin: 0;
+                font-family: myFont;
+            }
+
+            body {
+                background-color: #050505;
+                color: #d3d3d3;
+            }
+
+            /* nagłówek w którym znajduje się navigacja */
+            header {
+                position: fixed;
+                width: 100%;
+                top: 0;
+                background-color: #111111;
+                border-bottom: 2px solid #d3d3d3;
+                padding: 15px;
+                display: flex;
+                justify-content: space-around;
+            }
+
+            header a {
+                color: #d3d3d3;
+                text-decoration: none;
+                transition: 1s;
+            }
+
+            header a:hover {
+                text-shadow: #1c39e2 0px 8px 2px;
+                text-decoration:underline;
+                
+            }
+
+            /* karta ID, zdjęcie i krótki opis */
+            #karta {
+                margin-top: 150px;
+                margin-bottom: 150px;
+                display: flex;
+                justify-content: space-around;
+            }
+            
+            #karta2 {
+                display: flex;
+                justify-content: space-around;
+                background-color: #111111;
+                border: 2px solid #d3d3d3;
+                border-radius: 2px;
+                width: 500px;
+            }
+
+
+            #zdj {
+                margin: 20px;
+                display: flex;
+                justify-content: space-around;
+                width: 40%;
+            }
+
+            #opis {
+                margin: 20px;
+                border-left: 2px solid #d3d3d3;
+                width: 60%;
+            }
+
+            #opis ul {
+                list-style: none;
+            }
+
+            #zdj img {
+                width: 150px;
+                border-radius: 100px;
+                background-color: #1c39e2;
+                border: 1px solid #d3d3d3;
+                animation: ztilt 30s linear infinite;
+                box-shadow: #1c39e2 0 0 5px;
+                transition: 0.5s;
+            }
+
+            #zdj img:hover {
+                box-shadow: #1c39e2 0 0 10px;
+            }
+
+            @keyframes ztilt {
+                0% { transform: rotate(0deg); }
+                100% { transform: rotate(360deg); }
+            }
+
+            /* sociale */
+            #sociale {
+                margin-bottom: 150px;
+                display: flex;
+                justify-content: space-around;
+            }
+
+            #sociale div {
+                border: 2px solid #d3d3d3;
+                border-radius: 2px;
+                width: 25%;
+                padding: 20px;
+                text-align: center;
+            }
+
+            #sociale div a {
+                color: #1c39e2;
+            }
+
+            /* gra oraz krzyś */
+            #stuff {
+                margin-bottom: 150px;
+                display: flex;
+                justify-content: space-around;
+                
+            }
+
+            #stuff div {
+                width: 40%;
+                border: 2px solid #d3d3d3;
+                border-radius: 2px;
+            }
+
+            #krzys {
+                padding: 20px;
+                text-align: center;
+            }
+
+            #krzys img {
+                width: 400px;
+            }
+
+            #krzys a {
+
+            }
+
+
+
+        </style>
+
+    </head>
+    <body>
+        <!-- navigacja -->            
+        <header>
+            <a href="../index.html#karta">karta ID</a><a href="../index.html#sociale">sociale</a><a href="../index.html#game">gra</a><a href="../index.html#krzys">KRZYŚ</a><a href="../index.html#omnie">O mnie</a>
+        </header>
+
+        <!-- karta id: zdjęcie oraz króciutki opis -->
+        <section id="karta">
+            <div id="karta2">
+                <div id="zdj">
+                    <img src="hahahaha.png" alt="zdjęcie profilowe">
+                </div>
+
+
+                <div id="opis">
+                    <ul>
+                        <li>NICK: szoneman</li>
+                        <li>WIEK: 20</li>
+                        <li>PŁEĆ: Mężczyzna<br></li>
+                        <li>IQ: -3</li>
+                        <li>ZAINTERESOWANIA: rysowanie, programowanie, granie</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- sociale: instagram, itch.io, youtube?, ko-fi?, github? oraz moge dodać króciutkie opisy -->
+        <section id="sociale">
+            <div>
+                <a href="https://www.instagram.com/szoneman/" target="_blank"><img src="" alt="link do instagram"></a>
+                <p>miejsce, w którym udostępniam moje prace graficzne</p>
+            </div>
+            <div>
+                <a href="https://szoneman.itch.io" target="_blank"><img src="" alt="link do itch.io"></a>
+                <p>tutaj będą moje głupie gierki</p>
+            </div>
+            <div>
+                <a href="https://www.youtube.com/@szoneman" target="_blank"><img src="" alt="link do youtube"></a>
+                <p>no po protu filmiki, nie wiem co więcej mogę powiedzieć</p>
+            </div>
+        </section>
+
+        <!-- gierka jakaś i krzyś -->
+        <section id="stuff">
+            <div id="game">
+
+            </div>
+
+            <div id="krzys">
+                <h2>Moje OC</h2><br>
+                <img src="kkrzys.jpg" alt="krzyś"><br><br>
+                <a href="OC.html">Czytaj więcej</a>
+            </div>
+        </section>
+
+        <!-- o mnie? więcej informacji o mnie niż w karcie ID -->
+        <section id="omnie">
+            <p>
+                Ogólnie pochodze z Polski, ukończyłem technikum informatyczne z pozytywnym wynikiem (certyfikat!!!), jestem prostym człowiekiem, który jeżeli czymś się zainteresuje to potrafi siedzieć nad tym dobre parę godzin, po czym wypalić się i zapomnieć o tym.<br>
+                Moja ulubiona seria gier to <b>Horizon</b> od Guerrilla (nienadzę gry LEGO od nich, usuń sms), ale lubie również serię <b>Bendy</b> od Joey Drew Studios, oraz <b>The Escapists 2</b> od Team17
+            </p>
+        </section>
+
+        <!-- jakieś coś, takie ala miejsce do pisania które nic nie będzie robić -->
+        <section>
+
+        </section>
+
+
+        <footer>
+
+
+        </footer>
+
+    </body>
+
+
+</html>

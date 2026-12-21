@@ -6,7 +6,7 @@
         <style>
             @font-face {
                 font-family: myFont;
-                src: url(Anta-Regular.ttf);
+                src: url(pliki/Anta-Regular.ttf);
             }
 
             * {
@@ -21,6 +21,10 @@
 
             /* nagłówek w którym znajduje się navigacja */
             header {
+                z-index: 10;
+                position: fixed;
+                width: 100%;
+                top: 0;
                 background-color: #111111;
                 border-bottom: 2px solid #d3d3d3;
                 padding: 15px;
@@ -42,7 +46,8 @@
 
             /* karta ID, zdjęcie i krótki opis */
             #karta {
-                margin-top: 50px;
+                margin-top: 150px;
+                margin-bottom: 150px;
                 display: flex;
                 justify-content: space-around;
             }
@@ -95,13 +100,16 @@
 
             /* sociale */
             #sociale {
+                margin-bottom: 150px;
                 display: flex;
                 justify-content: space-around;
             }
 
             #sociale div {
-                border: 2px solid black;
-                width: 30%;
+                border: 2px solid #d3d3d3;
+                border-radius: 2px;
+                width: 25%;
+                padding: 20px;
                 text-align: center;
             }
 
@@ -111,45 +119,40 @@
 
             /* gra oraz krzyś */
             #stuff {
+                margin-bottom: 150px;
                 display: flex;
                 justify-content: space-around;
                 
             }
 
             #stuff div {
-                width: 45%;
-            }
-
-            #krzys {
-                text-align: center;
-            }
-
-
-            #c1 {
-                text-align: center;
-                background-color: red;
-                margin-left: 10%;
-                margin-right: 10%;
-            }
-            
-            #c1 div {
-                display: inline-block;
-                text-align: center;
+                width: 40%;
+                border: 2px solid #d3d3d3;
+                border-radius: 2px;
                 padding: 20px;
-            }
-            
-            #zdj {
-                width:40%;
+                text-align: center;
             }
 
-            #opis {
-                width: 50%;
+
+            #krzys img {
+                width: 384px;
             }
-            
-            #zdj img {
-                width: 200px;
-                border-radius: 500px;
+
+
+            #krzys a {
+                color: #d3d3d3;
+                text-decoration: none;
+                transition: 1s;
             }
+
+            #krzys a:hover {
+                text-shadow: #1c39e2 0px 8px 2px;
+                text-decoration:underline;
+                
+            }
+
+
+
         </style>
 
     </head>
@@ -163,7 +166,7 @@
         <section id="karta">
             <div id="karta2">
                 <div id="zdj">
-                    <img src="hahahaha.png" alt="zdjęcie profilowe">
+                    <img src="pliki/hahahaha.png" alt="zdjęcie profilowe">
                 </div>
 
 
@@ -198,18 +201,17 @@
         <!-- gierka jakaś i krzyś -->
         <section id="stuff">
             <div id="game">
-
-
-
-
-
-
-
+                <h3>Malutka gra bo czemu by nie</h3>
+                <p><i>(hazard XD)</i></p>
+            </div>
 
             <div id="krzys">
-                <h4>Moje OC</h4>
-                <img src="" alt="krzyś">
-                <button>Czytaj więcej</button>
+                <h2>Moje OC</h2><br>
+                <img src="pliki/kkrzys.jpg" alt="krzyś"><br><br>
+                <p>Jest to Demon o imieniu <i>Krzyś</i>, narodzony z niczego.<br>
+                Jest on bardzo przyjazny i o wielkim sercu jednakże, ludzie widzą go jako potwora.<br>
+                Próbuje przez to przybrać coraz to bardziej ludzką postać...<br><br>
+                <a href="OC/OC.html"><b>Dowiedz się więcej ></b></a>
             </div>
         </section>
 
