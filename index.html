@@ -3,6 +3,7 @@
     <head>
         <meta charset="utf-8">
         <title>Portfolio</title>
+        <link rel="stylesheet" href="xpliki/style.css">
         <style>
             @font-face {
                 font-family: myFont;
@@ -17,6 +18,12 @@
             body {
                 background-color: #050505;
                 color: #d3d3d3;
+            }
+
+            .bloki {
+                margin-bottom: 96px;
+                display: flex;
+                justify-content: space-around;
             }
 
             /* nagłówek w którym znajduje się navigacja */
@@ -46,8 +53,8 @@
 
             /* karta ID, zdjęcie i krótki opis */
             #karta {
-                margin-top: 150px;
-                margin-bottom: 150px;
+                margin-top: 128px;
+                margin-bottom: 96px;
                 display: flex;
                 justify-content: space-around;
             }
@@ -98,13 +105,39 @@
                 100% { transform: rotate(360deg); }
             }
 
+            /* O mnie!! */
+            /*
+            #omnie {
+                display: flex;
+                justify-content: space-around;
+                margin-bottom: 150px;
+            }
+            */
+            #omnie div {
+                width: 90%;
+                padding: 20px;
+                border: 2px solid #d3d3d3;
+                border-radius: 2px;
+
+            }
+
+            #omnie div span a {
+                color: #d3d3d3;
+                transition: 1s;
+            }
+
+            #omnie div span a:hover {
+                text-shadow: #1c39e2 0px 8px 2px;                
+            }
+
             /* sociale */
+            /*
             #sociale {
                 margin-bottom: 150px;
                 display: flex;
                 justify-content: space-around;
             }
-
+            */
             #sociale div {
                 border: 2px solid #d3d3d3;
                 border-radius: 2px;
@@ -117,14 +150,19 @@
                 color: #1c39e2;
             }
 
+            #sociale div img {
+                width: 150px;
+            }
+
             /* gra oraz krzyś */
+            /*
             #stuff {
                 margin-bottom: 150px;
                 display: flex;
                 justify-content: space-around;
                 
             }
-
+            */
             #stuff div {
                 width: 40%;
                 border: 2px solid #d3d3d3;
@@ -152,14 +190,13 @@
             }
 
 
-
         </style>
 
     </head>
     <body>
         <!-- navigacja -->            
         <header>
-            <a href="#karta">karta ID</a><a href="#sociale">sociale</a><a href="#game">gra</a><a href="#krzys">KRZYŚ</a><a href="#omnie">O mnie</a>
+            <a href="#karta">karta ID</a><a href="#omnie">O mnie</a><a href="#sociale">sociale</a><a href="#game">gra</a><a href="#krzys">KRZYŚ</a>
         </header>
 
         <!-- karta id: zdjęcie oraz króciutki opis -->
@@ -182,24 +219,46 @@
             </div>
         </section>
 
-        <!-- sociale: instagram, itch.io, youtube?, ko-fi?, github? oraz moge dodać króciutkie opisy -->
-        <section id="sociale">
+        <!-- o mnie? więcej informacji o mnie niż w karcie ID -->
+        <section id="omnie" class="bloki">
             <div>
-                <a href="https://www.instagram.com/szoneman/" target="_blank"><img src="" alt="link do instagram"></a>
+                <p>
+                    Ogólnie pochodze z Polski, ukończyłem technikum informatyczne z pozytywnym wynikiem (certyfikat INF 02, INF 03!!!),<br> 
+                    jestem prostym człowiekiem, który jeżeli czymś się zainteresuje to potrafi siedzieć nad tym dobre parę godzin, po czym wypalić się i stracić na to chęć :3<br>
+                    Moje ulubione gry to: 
+                    <ul>
+                        <li><b>Horizon: Zero Dawn</b> od Guerrilla (nienadzę gry LEGO od nich, usuń sms)</li>
+                        <li><b>Horizon: Forbidden West</b> też od Guerrilla</li>
+                        <li><b>Bendy and The Ink Machine</b> od Joey Drew Studios</li>
+                        <li><b>The Escapists 2</b> od Team17</li>
+                    </ul>
+                    Kocham koty oraz z jakiegoś powodu te ptaki kiwi, mega są.<br>
+                    Interesuje się również rysowaniem, robie to tak naprawdę od małego jako hobby, staram się robić coraz to nowsze i ciekawsze prace<br>
+                    Robię na papierze i czasem na pc oraz może zacznę modelować w blenderze, <br>
+                    Jak i lubie sobie czasem programować, z czego najprzyjemniej pracuje mi się w silniku <span><a href="https://love2d.org" target="_blank">love2d</a></span>, przy użyciu języka lua.
+
+                </p>
+            </div>
+        </section>
+
+        <!-- sociale: instagram, itch.io, youtube?, ko-fi?, github? oraz moge dodać króciutkie opisy -->
+        <section id="sociale" class="bloki">
+            <div>
+                <a href="https://www.instagram.com/szoneman/" target="_blank"><img src="pliki/ig.png" alt="link do instagram"></a>
                 <p>miejsce, w którym udostępniam moje prace graficzne</p>
             </div>
             <div>
-                <a href="https://szoneman.itch.io" target="_blank"><img src="" alt="link do itch.io"></a>
+                <a href="https://szoneman.itch.io" target="_blank"><img src="pliki/itchlogo.png" alt="link do itch.io"></a>
                 <p>tutaj będą moje głupie gierki</p>
             </div>
             <div>
-                <a href="https://www.youtube.com/@szoneman" target="_blank"><img src="" alt="link do youtube"></a>
+                <a href="https://www.youtube.com/@szoneman" target="_blank"><img src="pliki/yt.png" alt="link do youtube"></a>
                 <p>no po protu filmiki, nie wiem co więcej mogę powiedzieć</p>
             </div>
         </section>
 
         <!-- gierka jakaś i krzyś -->
-        <section id="stuff">
+        <section id="stuff" class="bloki">
             <div id="game">
                 <h3>Malutka gra bo czemu by nie</h3>
                 <p><i>(hazard XD)</i></p>
@@ -215,13 +274,7 @@
             </div>
         </section>
 
-        <!-- o mnie? więcej informacji o mnie niż w karcie ID -->
-        <section id="omnie">
-            <p>
-                Ogólnie pochodze z Polski, ukończyłem technikum informatyczne z pozytywnym wynikiem (certyfikat!!!), jestem prostym człowiekiem, który jeżeli czymś się zainteresuje to potrafi siedzieć nad tym dobre parę godzin, po czym wypalić się i zapomnieć o tym.<br>
-                Moja ulubiona seria gier to <b>Horizon</b> od Guerrilla (nienadzę gry LEGO od nich, usuń sms), ale lubie również serię <b>Bendy</b> od Joey Drew Studios, oraz <b>The Escapists 2</b> od Team17
-            </p>
-        </section>
+
 
         <!-- jakieś coś, takie ala miejsce do pisania które nic nie będzie robić -->
         <section>

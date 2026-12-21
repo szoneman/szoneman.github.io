@@ -1,0 +1,146 @@
+@font-face {
+    font-family: myFont;
+    src: url(Anta-Regular.ttf);
+}
+
+* {
+    margin: 0;
+    font-family: myFont;
+}
+
+body {
+    background-color: #050505;
+    color: #d3d3d3;
+}
+
+/* nagłówek w którym znajduje się navigacja */
+header {
+    z-index: 10;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: #111111;
+    border-bottom: 2px solid #d3d3d3;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+header a {
+    color: #d3d3d3;
+    text-decoration: none;
+    transition: 1s;
+}
+
+header a:hover {
+    text-shadow: #1c39e2 0px 8px 2px;
+    text-decoration:underline;
+    
+}
+
+/* karta ID, zdjęcie i krótki opis */
+#karta {
+    margin-top: 150px;
+    margin-bottom: 150px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#karta2 {
+    display: flex;
+    justify-content: space-around;
+    background-color: #111111;
+    border: 2px solid #d3d3d3;
+    border-radius: 2px;
+    width: 500px;
+}
+
+
+#zdj {
+    margin: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 40%;
+}
+
+#opis {
+    margin: 20px;
+    border-left: 2px solid #d3d3d3;
+    width: 60%;
+}
+
+#opis ul {
+    list-style: none;
+}
+
+#zdj img {
+    width: 150px;
+    border-radius: 100px;
+    background-color: #1c39e2;
+    border: 1px solid #d3d3d3;
+    animation: ztilt 30s linear infinite;
+    box-shadow: #1c39e2 0 0 5px;
+    transition: 0.5s;
+}
+
+#zdj img:hover {
+    box-shadow: #1c39e2 0 0 10px;
+}
+
+@keyframes ztilt {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* sociale */
+#sociale {
+    margin-bottom: 150px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#sociale div {
+    border: 2px solid #d3d3d3;
+    border-radius: 2px;
+    width: 25%;
+    padding: 20px;
+    text-align: center;
+}
+
+#sociale div a {
+    color: #1c39e2;
+}
+
+/* gra oraz krzyś */
+#stuff {
+    margin-bottom: 150px;
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+#stuff div {
+    width: 40%;
+    border: 2px solid #d3d3d3;
+    border-radius: 2px;
+    padding: 20px;
+    text-align: center;
+}
+
+
+#krzys img {
+    width: 384px;
+}
+
+
+#krzys a {
+    color: #d3d3d3;
+    text-decoration: none;
+    transition: 1s;
+}
+
+#krzys a:hover {
+    text-shadow: #1c39e2 0px 8px 2px;
+    text-decoration:underline;
+    
+}
