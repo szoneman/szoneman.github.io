@@ -4,39 +4,40 @@
         <meta charset="utf-8">
         <title>Portfolio</title>
         <style>
+            @font-face {
+                font-family: myFont;
+                src: url(Anta-Regular.ttf);
+            }
+
             * {
                 margin: 0;
-                font-family: helvetica;
+                font-family: myFont;
             }
 
             body {
-                background-color: #050500;
-                color: #9db2c8;
+                background-color: #050505;
+                color: #d3d3d3;
             }
 
             /* nagłówek w którym znajduje się navigacja */
             header {
-                background-color: #001836;
-                border-bottom: 2px solid #5a83ab;
-                border-left: 2px solid #5a83ab;
-                border-right: 2px solid #5a83ab;
-                border-radius: 0 0 5px 5px;
-                margin-left: 30px;
-                margin-right: 30px;
+                background-color: #111111;
+                border-bottom: 2px solid #d3d3d3;
                 padding: 15px;
                 display: flex;
                 justify-content: space-around;
             }
 
             header a {
-                color: #9db2c8;
+                color: #d3d3d3;
                 text-decoration: none;
-                transition: 0.5s;
+                transition: 1s;
             }
 
             header a:hover {
-                text-shadow: #476189 0 0 15px;
-
+                text-shadow: #1c39e2 0px 8px 2px;
+                text-decoration:underline;
+                
             }
 
             /* karta ID, zdjęcie i krótki opis */
@@ -49,20 +50,12 @@
             #karta2 {
                 display: flex;
                 justify-content: space-around;
-                background-color: #1e2b3b;
-                border: 2px solid #476189;
-                border-radius: 20px;
+                background-color: #111111;
+                border: 2px solid #d3d3d3;
+                border-radius: 2px;
                 width: 500px;
-                animation: kshadow 60s linear infinite;
             }
 
-            @keyframes kshadow {
-                100% {box-shadow: #1e2b3b 5px 5px 40px;}
-                75% {box-shadow: #1e2b3b -5px 5px 40px;}
-                50% {box-shadow: #1e2b3b -5px -5px 40px;}
-                25% {box-shadow: #1e2b3b 5px -5px 40px;}
-                0% {box-shadow: #1e2b3b 5px 5px 40px;}
-            }
 
             #zdj {
                 margin: 20px;
@@ -73,7 +66,7 @@
 
             #opis {
                 margin: 20px;
-                border-left: 2px solid #476189;
+                border-left: 2px solid #d3d3d3;
                 width: 60%;
             }
 
@@ -84,15 +77,15 @@
             #zdj img {
                 width: 150px;
                 border-radius: 100px;
-                background-color: #1e2b3b;
-                border: 1px solid #5a83ab;
+                background-color: #1c39e2;
+                border: 1px solid #d3d3d3;
                 animation: ztilt 30s linear infinite;
-                box-shadow: #324461 0 0 5px;
+                box-shadow: #1c39e2 0 0 5px;
                 transition: 0.5s;
             }
 
             #zdj img:hover {
-                box-shadow: #324461 0 0 10px;
+                box-shadow: #1c39e2 0 0 10px;
             }
 
             @keyframes ztilt {
@@ -110,6 +103,10 @@
                 border: 2px solid black;
                 width: 30%;
                 text-align: center;
+            }
+
+            #sociale div a {
+                color: #1c39e2;
             }
 
             /* gra oraz krzyś */
@@ -160,16 +157,16 @@
         <!-- sociale: instagram, itch.io, youtube?, ko-fi?, github? oraz moge dodać króciutkie opisy -->
         <section id="sociale">
             <div>
+                <a href="https://www.instagram.com/szoneman/" target="_blank"><img src="" alt="link do instagram"></a>
                 <p>miejsce, w którym udostępniam moje prace graficzne</p>
-                <a href=""><img src="" alt=""></a>
             </div>
             <div>
+                <a href="https://szoneman.itch.io" target="_blank"><img src="" alt="link do itch.io"></a>
                 <p>tutaj będą moje głupie gierki</p>
-                <a href=""><img src="" alt=""></a>
             </div>
             <div>
+                <a href="https://www.youtube.com/@szoneman" target="_blank"><img src="" alt="link do youtube"></a>
                 <p>no po protu filmiki, nie wiem co więcej mogę powiedzieć</p>
-                <a href=""><img src="" alt=""></a>
             </div>
         </section>
 
