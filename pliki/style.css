@@ -1,6 +1,6 @@
 @font-face {
     font-family: myFont;
-    src: url(Anta-Regular.ttf);
+    src: url(pliki/Anta-Regular.ttf);
 }
 
 * {
@@ -8,9 +8,23 @@
     font-family: myFont;
 }
 
+p, li, td, h2, h3 {
+    cursor: default;
+}
+
+a {
+    cursor: pointer;
+}
+
 body {
     background-color: #050505;
     color: #d3d3d3;
+}
+
+.bloki {
+    padding-top: 96px;
+    display: flex;
+    justify-content: space-around;
 }
 
 /* nagłówek w którym znajduje się navigacja */
@@ -19,7 +33,7 @@ header {
     position: fixed;
     width: 100%;
     top: 0;
-    background-color: #111111;
+    background-color: #101010;
     border-bottom: 2px solid #d3d3d3;
     padding: 15px;
     display: flex;
@@ -29,7 +43,7 @@ header {
 header a {
     color: #d3d3d3;
     text-decoration: none;
-    transition: 1s;
+    transition: 0.5s;
 }
 
 header a:hover {
@@ -40,8 +54,8 @@ header a:hover {
 
 /* karta ID, zdjęcie i krótki opis */
 #karta {
-    margin-top: 150px;
-    margin-bottom: 150px;
+    padding-top: 128px;
+    margin-bottom: 32px;
     display: flex;
     justify-content: space-around;
 }
@@ -49,7 +63,7 @@ header a:hover {
 #karta2 {
     display: flex;
     justify-content: space-around;
-    background-color: #111111;
+    background-color: #101010;
     border: 2px solid #d3d3d3;
     border-radius: 2px;
     width: 500px;
@@ -92,55 +106,195 @@ header a:hover {
     100% { transform: rotate(360deg); }
 }
 
+/* O mnie!! */
+/*
+#omnie {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 150px;
+}
+*/
+#omnie div {
+    background-color: #101010;
+    width: 90%;
+    padding: 20px;
+    border: 2px solid #d3d3d3;
+    border-radius: 2px;
+
+}
+
+#omnie div span a {
+    color: #d3d3d3;
+    transition: 0.5s;
+}
+
+#omnie div span a:hover {
+    text-shadow: #1c39e2 0px 8px 2px;                
+}
+
 /* sociale */
+/*
 #sociale {
     margin-bottom: 150px;
     display: flex;
     justify-content: space-around;
 }
-
+*/
 #sociale div {
+    background-color: #101010;
     border: 2px solid #d3d3d3;
     border-radius: 2px;
-    width: 25%;
+    width: 20%;
     padding: 20px;
     text-align: center;
+    
 }
 
 #sociale div a {
     color: #1c39e2;
 }
 
+#sociale div img {
+    max-width: 100%;
+    height: auto;
+    width: 100px;
+    filter: drop-shadow(0 0 2px #d3d3d3);
+    transition: 0.5s;
+}
+
+#sociale div img:hover {
+    filter: drop-shadow(0 0 4px #1c39e2);
+}
+
 /* gra oraz krzyś */
+/*
 #stuff {
     margin-bottom: 150px;
     display: flex;
     justify-content: space-around;
     
 }
-
-#stuff div {
+*/
+#krzys, #game  {
+    background-color: #0e0e0e;
     width: 40%;
     border: 2px solid #d3d3d3;
     border-radius: 2px;
     padding: 20px;
     text-align: center;
+    
 }
 
+#slots {
+    margin-top: 16px;
+    border: 2px solid #d3d3d3;
+    border-radius: 2px;
+    padding: 8px;
+}
+
+#slots table {
+    display: inline-block;
+    border-collapse: collapse;
+    border: 1px solid #d3d3d3;
+}
+
+#slots td {
+    font-size: 20px;
+    padding: 10px;
+    border: 1px solid #d3d3d3;
+}
+
+#slots p {
+    margin: 20px;
+}
+
+#slots input {
+    color: #d3d3d3;
+    background-color: #101010;
+    padding: 20px;
+    border: 2px solid #d3d3d3;
+    border-radius: 2px;
+    transition: 0.5s;
+}
+#slots input:hover {
+    background-color: #12121c;
+    cursor: pointer;
+    text-shadow: #1c39e2 0px 8px 2px;
+    
+}
 
 #krzys img {
+    max-width: 100%;
+    height: auto;
     width: 384px;
+    box-shadow: #d3d3d3 0 0 4px;
 }
 
 
 #krzys a {
     color: #d3d3d3;
-    text-decoration: none;
-    transition: 1s;
+    transition: 0.5s;
 }
 
 #krzys a:hover {
     text-shadow: #1c39e2 0px 8px 2px;
-    text-decoration:underline;
     
+}
+
+/* coś i tyle */
+#cos {
+    margin-bottom: 64px;
+}
+
+#cos div {
+    text-align: center;
+    width: 80%;
+}
+
+textarea {
+    padding: 4px;
+    height: 64px;
+    color: #d3d3d3;
+    background-color: #101010;
+    width: 100%;
+    resize: none;
+    border: 2px solid #d3d3d3;
+    border-radius: 2px;
+
+}
+
+#cos div input {
+    margin-top: 16px;
+    padding: 10px;
+    color: #d3d3d3;
+    background-color: #101010;
+    border: 2px solid #d3d3d3;
+    border-radius: 2px;
+    transition: 0.5s;
+}
+
+#cos div input:hover {
+    background-color: #12121c;
+    cursor: pointer;
+    text-shadow: #1c39e2 0px 8px 2px;
+    
+}
+/* stoopka bo czemu by nie */
+footer {
+    background-color: #101010;
+    padding-top: 32px;
+    padding-bottom: 32px;
+
+    width: 100%;
+    border-top: 2px solid #d3d3d3;
+    text-align: center;
+}
+
+/* pozostałe składniki */
+.hidden {
+    display: none;
+}
+
+.opacity {
+    opacity: 0%;
 }

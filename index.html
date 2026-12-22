@@ -3,195 +3,12 @@
     <head>
         <meta charset="utf-8">
         <title>Portfolio</title>
-        <link rel="stylesheet" href="xpliki/style.css">
+        <link rel="icon" href="favicon.ico">
+        <link rel="stylesheet" type="text/css" href="pliki/style.css">
         <style>
-            @font-face {
-                font-family: myFont;
-                src: url(pliki/Anta-Regular.ttf);
-            }
-
-            * {
-                margin: 0;
-                font-family: myFont;
-            }
-
-            body {
-                background-color: #050505;
-                color: #d3d3d3;
-            }
-
-            .bloki {
-                margin-bottom: 96px;
-                display: flex;
-                justify-content: space-around;
-            }
-
-            /* nagłówek w którym znajduje się navigacja */
-            header {
-                z-index: 10;
-                position: fixed;
-                width: 100%;
-                top: 0;
-                background-color: #111111;
-                border-bottom: 2px solid #d3d3d3;
-                padding: 15px;
-                display: flex;
-                justify-content: space-around;
-            }
-
-            header a {
-                color: #d3d3d3;
-                text-decoration: none;
-                transition: 1s;
-            }
-
-            header a:hover {
-                text-shadow: #1c39e2 0px 8px 2px;
-                text-decoration:underline;
-                
-            }
-
-            /* karta ID, zdjęcie i krótki opis */
-            #karta {
-                margin-top: 128px;
-                margin-bottom: 96px;
-                display: flex;
-                justify-content: space-around;
-            }
             
-            #karta2 {
-                display: flex;
-                justify-content: space-around;
-                background-color: #111111;
-                border: 2px solid #d3d3d3;
-                border-radius: 2px;
-                width: 500px;
-            }
-
-
-            #zdj {
-                margin: 20px;
-                display: flex;
-                justify-content: space-around;
-                width: 40%;
-            }
-
-            #opis {
-                margin: 20px;
-                border-left: 2px solid #d3d3d3;
-                width: 60%;
-            }
-
-            #opis ul {
-                list-style: none;
-            }
-
-            #zdj img {
-                width: 150px;
-                border-radius: 100px;
-                background-color: #1c39e2;
-                border: 1px solid #d3d3d3;
-                animation: ztilt 30s linear infinite;
-                box-shadow: #1c39e2 0 0 5px;
-                transition: 0.5s;
-            }
-
-            #zdj img:hover {
-                box-shadow: #1c39e2 0 0 10px;
-            }
-
-            @keyframes ztilt {
-                0% { transform: rotate(0deg); }
-                100% { transform: rotate(360deg); }
-            }
-
-            /* O mnie!! */
-            /*
-            #omnie {
-                display: flex;
-                justify-content: space-around;
-                margin-bottom: 150px;
-            }
-            */
-            #omnie div {
-                width: 90%;
-                padding: 20px;
-                border: 2px solid #d3d3d3;
-                border-radius: 2px;
-
-            }
-
-            #omnie div span a {
-                color: #d3d3d3;
-                transition: 1s;
-            }
-
-            #omnie div span a:hover {
-                text-shadow: #1c39e2 0px 8px 2px;                
-            }
-
-            /* sociale */
-            /*
-            #sociale {
-                margin-bottom: 150px;
-                display: flex;
-                justify-content: space-around;
-            }
-            */
-            #sociale div {
-                border: 2px solid #d3d3d3;
-                border-radius: 2px;
-                width: 25%;
-                padding: 20px;
-                text-align: center;
-            }
-
-            #sociale div a {
-                color: #1c39e2;
-            }
-
-            #sociale div img {
-                width: 150px;
-            }
-
-            /* gra oraz krzyś */
-            /*
-            #stuff {
-                margin-bottom: 150px;
-                display: flex;
-                justify-content: space-around;
-                
-            }
-            */
-            #stuff div {
-                width: 40%;
-                border: 2px solid #d3d3d3;
-                border-radius: 2px;
-                padding: 20px;
-                text-align: center;
-            }
-
-
-            #krzys img {
-                width: 384px;
-            }
-
-
-            #krzys a {
-                color: #d3d3d3;
-                text-decoration: none;
-                transition: 1s;
-            }
-
-            #krzys a:hover {
-                text-shadow: #1c39e2 0px 8px 2px;
-                text-decoration:underline;
-                
-            }
-
 
         </style>
-
     </head>
     <body>
         <!-- navigacja -->            
@@ -223,15 +40,17 @@
         <section id="omnie" class="bloki">
             <div>
                 <p>
-                    Ogólnie pochodze z Polski, ukończyłem technikum informatyczne z pozytywnym wynikiem (certyfikat INF 02, INF 03!!!),<br> 
+                    Ogólnie pochodze z Polski, ukończyłem technikum informatyczne z pozytywnym wynikiem (certyfikat INF.02, INF.03!!!),<br> 
                     jestem prostym człowiekiem, który jeżeli czymś się zainteresuje to potrafi siedzieć nad tym dobre parę godzin, po czym wypalić się i stracić na to chęć :3<br>
                     Moje ulubione gry to: 
+                </p>    
                     <ul>
                         <li><b>Horizon: Zero Dawn</b> od Guerrilla (nienadzę gry LEGO od nich, usuń sms)</li>
                         <li><b>Horizon: Forbidden West</b> też od Guerrilla</li>
                         <li><b>Bendy and The Ink Machine</b> od Joey Drew Studios</li>
                         <li><b>The Escapists 2</b> od Team17</li>
                     </ul>
+                <p>
                     Kocham koty oraz z jakiegoś powodu te ptaki kiwi, mega są.<br>
                     Interesuje się również rysowaniem, robie to tak naprawdę od małego jako hobby, staram się robić coraz to nowsze i ciekawsze prace<br>
                     Robię na papierze i czasem na pc oraz może zacznę modelować w blenderze, <br>
@@ -252,6 +71,10 @@
                 <p>tutaj będą moje głupie gierki</p>
             </div>
             <div>
+                <a href="https://steamcommunity.com/id/szoneman/" target="_blank"><img src="pliki/steam.png" alt="link do steam"></a>
+                <p>a tutaj mój steam, można obczaić jakie gierki są grane</p>
+            </div>
+            <div>
                 <a href="https://www.youtube.com/@szoneman" target="_blank"><img src="pliki/yt.png" alt="link do youtube"></a>
                 <p>no po protu filmiki, nie wiem co więcej mogę powiedzieć</p>
             </div>
@@ -262,28 +85,100 @@
             <div id="game">
                 <h3>Malutka gra bo czemu by nie</h3>
                 <p><i>(hazard XD)</i></p>
+                <div id="slots">
+                    <p>Kasa: <span id="kasa">1000</span></p>
+                    <table>
+                        <tr><td id="s1">0</td><td id="s2">0</td><td id="s3">0</td></tr>
+                    </table>
+                    <p id="nagroda" class="opacity">.</p>
+                    <input type="button" id="przycisk" value="zakręć >" onclick="hazard()">
+                    <input type="button" id="przycisk2" value="czekaj" class="hidden"><br><br>
+                    <input type="button" value="restart" onclick="restart()">
+                    <script>
+                        kasa = 1000;
+    
+                        function hazard() {
+                            if (kasa > 0) {
+                                document.getElementById('przycisk').classList.toggle('hidden');
+                                document.getElementById('przycisk2').classList.toggle('hidden');
+                                kasa -= 10;
+                                document.getElementById('s1').innerText = s10 = Math.floor(Math.random() * 9);
+                                document.getElementById('s2').innerText = s20 = Math.floor(Math.random() * 9);
+                                document.getElementById('s3').innerText = s30 = Math.floor(Math.random() * 9);
+                                
+                                if (s10==s20 && s20==s30) {
+                                    document.getElementById('nagroda').classList.remove('opacity');
+                                    document.getElementById('nagroda').innerText = "JACKPOT!! +200";
+                                    kasa += 200;
+                                } else if (s10==s20 || s10==s30 || s20==s30) {
+                                    document.getElementById('nagroda').classList.remove('opacity');
+                                    document.getElementById('nagroda').innerText = "Nagroda za Parę! +5";
+                                    kasa += 5;
+                                } else {
+                                    document.getElementById('nagroda').classList.add('opacity');
+                                }
+
+                                document.getElementById('kasa').innerText = kasa;
+
+                                setTimeout(function() {document.getElementById('przycisk').classList.remove('hidden'); document.getElementById('przycisk2').classList.add('hidden');}, 1000);
+                            }
+                                        
+                        }
+
+                        function restart() {
+                            document.getElementById('kasa').innerText = kasa = 1000;
+                            document.getElementById('s1').innerText = 0;
+                            document.getElementById('s2').innerText = 0;
+                            document.getElementById('s3').innerText = 0;
+                            document.getElementById('przycisk').classList.remove('hidden');
+                            document.getElementById('przycisk2').classList.add('hidden');
+                            document.getElementById('nagroda').classList.add('opacity');
+                        }
+
+
+                    </script>
+                </div>
+
             </div>
 
             <div id="krzys">
                 <h2>Moje OC</h2><br>
                 <img src="pliki/kkrzys.jpg" alt="krzyś"><br><br>
-                <p>Jest to Demon o imieniu <i>Krzyś</i>, narodzony z niczego.<br>
-                Jest on bardzo przyjazny i o wielkim sercu jednakże, ludzie widzą go jako potwora.<br>
-                Próbuje przez to przybrać coraz to bardziej ludzką postać...<br><br>
-                <a href="OC/OC.html"><b>Dowiedz się więcej ></b></a>
+                <p>
+                    Jest to Demon o imieniu <i>Krzyś</i>, narodzony z niczego.<br>
+                    Jest on bardzo przyjazny i o wielkim sercu jednakże, ludzie widzą go jako potwora.<br>
+                    Próbuje przez to przybrać coraz to bardziej ludzką postać...<br><br>
+                    <a href="OC/OC.html"><b>Dowiedz się więcej ></b></a>
+                </p>
             </div>
         </section>
 
 
 
         <!-- jakieś coś, takie ala miejsce do pisania które nic nie będzie robić -->
-        <section>
-
+        <section id="cos" class="bloki">
+            <div>
+                <textarea id="textarea" placeholder="Hola Hola! Witam w okienku do pisania! Nic to nie zmienia ale miałem taki kaprys aby to dodać">Okienko do pisania.</textarea>
+                <input type="button" value="Zatwierdź >" onclick="secret()">
+                <br><br>
+                <p id="secret" class="hidden">wow! udało ci się znaleźć mini sekrecik ups...</p>
+            </div>
         </section>
+        <script>
+            function secret() {
+                x = document.getElementById('textarea').value;
+                if (x == 'kiwi') {
+                    document.getElementById('secret').classList.remove('hidden');
+                } else {
+                    document.getElementById('secret').classList.add('hidden');
+                }
+            }
+        </script>
 
 
+        <!-- stoopka -->
         <footer>
-
+            <p>:3</p>
 
         </footer>
 
