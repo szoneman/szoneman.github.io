@@ -110,17 +110,19 @@
                                     document.getElementById('nagroda').classList.remove('opacity');
                                     document.getElementById('nagroda').innerText = "JACKPOT!! +200";
                                     kasa += 200;
+                                    setTimeout(function() {document.getElementById('przycisk').classList.remove('hidden'); document.getElementById('przycisk2').classList.add('hidden');}, 1500);
                                 } else if (s10==s20 || s10==s30 || s20==s30) {
                                     document.getElementById('nagroda').classList.remove('opacity');
                                     document.getElementById('nagroda').innerText = "Nagroda za Parę! +5";
                                     kasa += 5;
+                                    setTimeout(function() {document.getElementById('przycisk').classList.remove('hidden'); document.getElementById('przycisk2').classList.add('hidden');}, 500);
                                 } else {
                                     document.getElementById('nagroda').classList.add('opacity');
+                                    setTimeout(function() {document.getElementById('przycisk').classList.remove('hidden'); document.getElementById('przycisk2').classList.add('hidden');}, 300);                            
                                 }
 
                                 document.getElementById('kasa').innerText = kasa;
 
-                                setTimeout(function() {document.getElementById('przycisk').classList.remove('hidden'); document.getElementById('przycisk2').classList.add('hidden');}, 1000);
                             }
                                         
                         }
@@ -142,13 +144,13 @@
             </div>
 
             <div id="krzys">
-                <h2>Moje OC</h2><br>
+                <h2><a href="OC/OC.html" style="cursor:default; text-decoration: none;">Moje OC</a></h2><br>
                 <img src="pliki/kkrzys.jpg" alt="krzyś"><br><br>
                 <p>
                     Jest to Demon o imieniu <i>Krzyś</i>, narodzony z niczego.<br>
                     Jest on bardzo przyjazny i o wielkim sercu jednakże, ludzie widzą go jako potwora.<br>
                     Próbuje przez to przybrać coraz to bardziej ludzką postać...<br><br>
-                    <a href="OC/OC.html"><b>Dowiedz się więcej ></b></a>
+                    <a href="OC/OC.html" id="oc"><b>Dowiedz się więcej ></b></a>
                 </p>
             </div>
         </section>
